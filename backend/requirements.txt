@@ -1,0 +1,11 @@
+flask
+flask-cors
+selenium
+beautifulsoup4
+pandas
+numpy
+textblob
+vaderSentiment
+pymongo
+python-dotenv
+gunicorn
